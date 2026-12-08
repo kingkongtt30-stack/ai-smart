@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI SMART - Trợ lý học tập</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <span class="logo-icon">✦</span>
+            <span>AI SMART</span>
+        </div>
+
+        <div class="menu-title">MENU CHÍNH</div>
+
+        <nav class="menu">
+            <a href="#tong-quan" class="menu-item active">
+                🏠 Tổng quan
+            </a>
+
+            <a href="#tro-ly-ai" class="menu-item">
+                💬 Trợ lý AI
+            </a>
+
+            <a href="#hoc-tap" class="menu-item">
+                📚 Học tập
+            </a>
+
+            <a href="#bai-kiem-tra" class="menu-item">
+                📝 Bài kiểm tra
+            </a>
+
+            <a href="#ke-hoach" class="menu-item">
+                📅 Kế hoạch học tập
+            </a>
+
+            <a href="#tien-do" class="menu-item">
+                📊 Tiến độ học tập
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="#cai-dat" class="menu-item">
+                ⚙️ Cài đặt
+            </a>
+
+            <div class="user-profile">
+                <div class="avatar">MQ</div>
+
+                <div>
+                    <strong>Học sinh</strong>
+                    <p>Thành viên AI SMART</p>
+                </div>
+            </div>
+        </div>
+
+    </aside>
+
+
+    <main class="main-content">
+
+        <header class="topbar" id="tong-quan">
+
+            <div>
+                <h2>Tổng quan</h2>
+                <p>Chào mừng bạn đến với AI SMART 👋</p>
+            </div>
+
+            <div class="topbar-right">
+                <button class="notification">🔔</button>
+                <div class="avatar">MQ</div>
+            </div>
+
+        </header>
+
+
+        <section class="welcome-banner">
+
+            <div class="welcome-text">
+
+                <span class="badge">AI LEARNING ASSISTANT</span>
+
+                <h1>
+                    Học tập thông minh<br>
+                    cùng AI SMART 🚀
+                </h1>
+
+                <p>
+                    Người bạn đồng hành giúp bạn học tốt hơn,
+                    hiểu sâu hơn và phát triển mỗi ngày.
+                </p>
+
+                <button class="primary-button"
+                        onclick="document.getElementById('tro-ly-ai').scrollIntoView({behavior:'smooth'})">
+                    Bắt đầu học ngay →
+                </button>
+
+            </div>
+
+            <div class="welcome-image">🤖</div>
+
+        </section>
+
+
+        <section class="section" id="hoc-tap">
+
+            <div class="section-header">
+                <h2>Chức năng thông minh</h2>
+                <p>Khám phá các công cụ học tập</p>
+            </div>
+
+            <div class="feature-grid">
+
+                <div class="feature-card blue">
+                    <div class="feature-icon">💬</div>
+                    <h3>Trợ lý AI</h3>
+                    <p>Giải đáp mọi thắc mắc học tập.</p>
+                    <button onclick="document.getElementById('tro-ly-ai').scrollIntoView({behavior:'smooth'})">
+                        Trò chuyện →
+                    </button>
+                </div>
+
+                <div class="feature-card purple">
+                    <div class="feature-icon">📖</div>
+                    <h3>Tóm tắt tài liệu</h3>
+                    <p>Hiểu nội dung nhanh chóng.</p>
+                    <button onclick="alert('Chức năng tóm tắt tài liệu sẽ được xây dựng tiếp theo.')">
+                        Tóm tắt →
+                    </button>
+                </div>
+
+                <div class="feature-card green" id="bai-kiem-tra">
+                    <div class="feature-icon">📝</div>
+                    <h3>Tạo bài kiểm tra</h3>
+                    <p>Luyện tập và kiểm tra kiến thức.</p>
+                    <button onclick="alert('Chức năng bài kiểm tra sẽ được xây dựng tiếp theo.')">
+                        Bắt đầu →
+                    </button>
+                </div>
+
+                <div class="feature-card orange" id="ke-hoach">
+                    <div class="feature-icon">📅</div>
+                    <h3>Kế hoạch học tập</h3>
+                    <p>Xây dựng lịch học hiệu quả.</p>
+                    <button onclick="alert('Chức năng kế hoạch học tập sẽ được xây dựng tiếp theo.')">
+                        Lập kế hoạch →
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="section" id="tro-ly-ai">
+
+            <div class="section-header">
+                <h2>Trò chuyện với AI SMART</h2>
+                <p>Hỏi AI bất cứ điều gì bạn muốn học</p>
+            </div>
+
+            <div class="chat-box">
+
+                <div id="chat-messages">
+
+                    <div class="ai-message">
+                        <div class="ai-avatar">🤖</div>
+
+                        <div class="message-content">
+                            <strong>AI SMART</strong>
+
+                            <p>
+                                Xin chào! Mình là AI SMART.
+                                Bạn muốn học gì hôm nay?
+                                Hãy đặt câu hỏi cho mình nhé!
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="chat-input">
+
+                    <input
+                        type="text"
+                        id="chat-input"
+                        placeholder="Nhập câu hỏi của bạn..."
+                        autocomplete="off"
+                    >
+
+                    <button id="send-button">➤</button>
+
+                </div>
+
+                <p id="chat-status"></p>
+
+            </div>
+
+        </section>
+
+
+        <section class="section" id="tien-do">
+            <div class="section-header">
+                <h2>Tiến độ học tập</h2>
+                <p>Chức năng thống kê sẽ được xây dựng tiếp theo.</p>
+            </div>
+        </section>
+
+
+        <section class="section" id="cai-dat">
+            <div class="section-header">
+                <h2>Cài đặt</h2>
+                <p>Cấu hình AI SMART sẽ được bổ sung ở giai đoạn sau.</p>
+            </div>
+        </section>
+
+
+        <footer>
+            © 2026 AI SMART - Trợ lý học tập thông minh
+        </footer>
+
+    </main>
+
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
